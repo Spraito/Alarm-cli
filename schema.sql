@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS alarms(
+  "id" INTEGER,
+  "time" TEXT NOT NULL UNIQUE,
+  PRIMARY KEY("id")
+)
